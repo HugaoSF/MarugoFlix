@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarugoFLix | Sessão Particular</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="MarugoFLix">
+      <span class="brand-mark">MF</span>
+      <span>
+        <strong>MarugoFLix</strong>
+        <small>Sessão particular</small>
+      </span>
+    </a>
+    <nav class="steps" aria-label="Etapas">
+      <span class="step active">Filme</span>
+      <span class="step">Lugar</span>
+      <span class="step">Pedido</span>
+    </nav>
+  </header>
+
+  <main class="invite-shell">
+    <section class="invite-card" aria-labelledby="moviesTitle">
+      <div class="invite-heading">
+        <p class="marugo-logo">MarugoFLix</p>
+        <p class="invite-address">QR 206 conjunto 18 casa 14 • Samambaia Norte</p>
+        <h1>Especial 5 anos</h1>
+        <div class="event-line">
+          <span>22 de maio</span>
+          <i aria-hidden="true"></i>
+          <span>Vagas limitadas</span>
+        </div>
+        <small>Sujeito a superlotação</small>
+      </div>
+
+      <div class="invite-title">
+        <h2 id="moviesTitle">Filmes em cartaz</h2>
+        <p>Sujeito a alteração</p>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie-card selected" data-movie="The drama">
+          <div class="movie-poster poster-drama">
+            <img src="Cartaz/Drama.png" alt="Cartaz do filme The drama">
+          </div>
+          <div class="movie-info">
+            <h3>The drama</h3>
+            <div class="movie-meta">
+              <span>Drama • 105 minutos</span>
+              <strong class="rating rating-18">18</strong>
+            </div>
+            <span class="showtime">22:00</span>
+          </div>
+        </article>
+
+        <article class="movie-card" data-movie="Como mágica">
+          <div class="movie-poster poster-magic">
+            <img src="Cartaz/como%20magica.png" alt="Cartaz do filme Como mágica">
+          </div>
+          <div class="movie-info">
+            <h3>Como mágica</h3>
+            <div class="movie-meta">
+              <span>Animação • 102 minutos</span>
+              <strong class="rating rating-10">10</strong>
+            </div>
+            <span class="showtime">22:00</span>
+          </div>
+        </article>
+
+        <article class="movie-card" data-movie="Bob Esponja em busca da Calça Quadrada">
+          <div class="movie-poster poster-sponge">
+            <img src="Cartaz/bob.png" alt="Cartaz do filme Bob Esponja em busca da Calça Quadrada">
+          </div>
+          <div class="movie-info">
+            <h3>Bob Esponja: em busca...</h3>
+            <div class="movie-meta">
+              <span>Desenho • 96 minutos</span>
+              <strong class="rating rating-free">L</strong>
+            </div>
+            <span class="showtime">22:00</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn primary" href="Acento.html" id="continueMovie">Escolher lugar</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>MarugoFLix • sessão exclusiva com direito a carinho e pipoca</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

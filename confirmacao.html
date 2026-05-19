@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarugoFLix | Confirmar Pedido</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="MarugoFLix">
+      <span class="brand-mark">MF</span>
+      <span>
+        <strong>MarugoFLix</strong>
+        <small>Finalizar reserva</small>
+      </span>
+    </a>
+    <nav class="steps" aria-label="Etapas">
+      <span class="step done">Filme</span>
+      <span class="step done">Lugar</span>
+      <span class="step active">Pedido</span>
+    </nav>
+  </header>
+
+  <main class="checkout-layout">
+    <section class="panel">
+      <div class="section-heading">
+        <p class="kicker">Bilheteria</p>
+        <h1>Escolha o ingresso</h1>
+      </div>
+
+      <div class="option-grid" id="ticketOptions">
+        <button class="option-card selected" type="button" data-ticket="Inteira - 2 mil beijos">
+          <span class="option-title">Inteira</span>
+          <span class="option-copy">Ingresso completo por 2 mil beijos.</span>
+        </button>
+        <button class="option-card" type="button" data-ticket="Meia - 1 mil beijos">
+          <span class="option-title">Meia</span>
+          <span class="option-copy">Meia entrada por 1 mil beijos.</span>
+        </button>
+      </div>
+
+      <div class="section-heading compact">
+        <p class="kicker">Bomboniere</p>
+        <h2>Monte o combo</h2>
+      </div>
+
+      <div class="snack-list">
+        <label class="snack-card">
+          <input type="radio" name="pipoca" value="Pipoca salgada" class="snack" checked>
+          <span class="snack-icon">P</span>
+          <span>
+            <strong>Pipoca salgada</strong>
+            <small>Clássica de cinema</small>
+          </span>
+        </label>
+        <label class="snack-card">
+          <input type="radio" name="pipoca" value="Pipoca doce" class="snack">
+          <span class="snack-icon">D</span>
+          <span>
+            <strong>Pipoca doce</strong>
+            <small>Para deixar a sessão mais fofinha</small>
+          </span>
+        </label>
+        <label class="snack-card">
+          <input type="checkbox" value="Refrigerante gelado" class="snack" checked>
+          <span class="snack-icon">R</span>
+          <span>
+            <strong>Refri</strong>
+            <small>Copo grande para dividir</small>
+          </span>
+        </label>
+        <label class="snack-card">
+          <input type="checkbox" value="Chocolate" class="snack">
+          <span class="snack-icon">C</span>
+          <span>
+            <strong>Chocolate</strong>
+            <small>Para o meio do filme</small>
+          </span>
+        </label>
+        <label class="snack-card">
+          <input type="checkbox" value="Snacks salgados" class="snack">
+          <span class="snack-icon">S</span>
+          <span>
+            <strong>Snacks</strong>
+            <small>Salgadinhos e besteirinhas</small>
+          </span>
+        </label>
+      </div>
+
+      <label class="message-label" for="message">Mensagem extra</label>
+      <textarea id="message" rows="4">Confirmo presença na nossa sessão MarugoFLix em casa.</textarea>
+    </section>
+
+    <aside class="summary-panel" aria-label="Resumo da reserva">
+      <div class="ticket-stub">
+        <span class="stub-label">Reserva MarugoFLix</span>
+        <h2 id="summaryMovie">The drama</h2>
+        <dl>
+          <div>
+            <dt>Lugar</dt>
+            <dd id="summarySeat">Sofá completo para dois</dd>
+          </div>
+          <div>
+            <dt>Ingresso</dt>
+            <dd id="summaryTicket">Inteira - 2 mil beijos</dd>
+          </div>
+          <div>
+            <dt>Combo</dt>
+            <dd id="summarySnacks">Pipoca salgada, Refrigerante gelado</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="cta-row stacked">
+        <button class="btn primary" id="sendWhatsapp" type="button">Confirmar compra</button>
+        <a class="btn ghost" href="Acento.html">Mudar lugar</a>
+      </div>
+
+      <p class="helper-text">Confirme o pedido clicando acima <strong>script.js</strong>.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>MarugoFLix • convite para data 22 de maio de 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
